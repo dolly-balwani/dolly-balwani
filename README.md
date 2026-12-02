@@ -12,7 +12,6 @@ Role: Engineering Student | B.E. 4th Year
 Focus: Full-Stack Development | AI/ML Enthusiast
 Location: India 🇮🇳
 Currently Building: Real-world scalable applications
-Fun Fact: I debug with coffee ☕ and deploy with confidence 🚀
 ```
 
 - 🎓 Pursuing **B.E. in Computer Science** — 4th Year
